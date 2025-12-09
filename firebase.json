@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"mqtt-client-app","appId":"1:814225693398:android:9be9d58b0a159747a5c777","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"mqtt-client-app","configurations":{"android":"1:814225693398:android:9be9d58b0a159747a5c777","web":"1:814225693398:web:01740def448cdad0a5c777"}}}}}}

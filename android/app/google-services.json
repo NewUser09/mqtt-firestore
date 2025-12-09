@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "814225693398",
+    "project_id": "mqtt-client-app",
+    "storage_bucket": "mqtt-client-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814225693398:android:9be9d58b0a159747a5c777",
+        "android_client_info": {
+          "package_name": "com.example.mqtt_client_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyXd0dfOWDMX2hn0vWaW_aiVWPX0_9qa0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
